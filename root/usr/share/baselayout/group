@@ -16,5 +16,5 @@ usb:x:14:
 cdrom:x:15:
 mail:x:34:
 nogroup:x:99:
-wheel:x:1001:
+wheel:x:30:
 lock:x:54:
